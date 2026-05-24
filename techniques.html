@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>БЖЖ-Техники</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <header class="header-container">
+            <div class="header-logo">
+                <img src="images/BjjLogoSVG.svg" alt="Brazilian Jiu-Jiutsu Logo">
+            </div>
+            <div>
+                <h1>Бразилско Жиу-Жицу</h1>
+                <p>Майсторство. Дисциплина. Уважение.</p>
+            </div>
+            <button class="burger-btn" id="burger-nav-home" onclick="OpenNav()">☰</button>
+        </header>
+
+        <nav class="nav-horizontal-text">
+            <a href="index.html">Начало</a>
+            <a href="#" class="active">Техники</a>
+            <a href="#">История</a>
+            <a href="#">График</a>
+            <a href="#">За нас</a>
+            <a href="#">Контакти</a>
+        </nav>
+
+        <div class="content-container">
+
+            <aside class="sidebar-left">
+                <nav class="nav-vertical">
+                    <a href="index.html">Начало</a>
+                    <a href="#" class="active">Техники</a>
+                    <a href="#">История</a>
+                    <a href="#">График</a>
+                    <a href="#">За нас</a>
+                    <a href="#">Контакти</a>
+                </nav>
+            </aside>
+
+            <main class="main-content">
+                <section class="video-gallery">
+                    <div class="video-card" onclick="OpenFullScreen('videos/Single_leg_TakeDown.mp4')">
+                        <video src="videos/Single_leg_TakeDown.mp4"></video>
+                        <h3>Влизане в един крак</h3>
+                        <p>Single Leg Takedown:Една от най-ефективните техники за преход от изправен стоеж към игра на земя.</p>
+                    </div>
+                    <div class="video-card" onclick="OpenFullScreen('videos/Osoto Gari takedown.mp4')">
+                        <video src="videos/Osoto Gari takedown.mp4"></video>
+                        <h3>Osoto Gari:</h3>
+                        <p>„Osoto Gari: Мощно, чисто и ефектно. Разрушаваш баланса, подсичаш опорния крак и контролираш срещата от първата секунда.</p>
+                    </div>
+                    <div class="video-card" onclick="OpenFullScreen('videos/ShoulderThrow.mp4')">
+                        <video src="videos/ShoulderThrow.mp4"></video>
+                        <h3>Хвърляне през рамо (Seoi Nage)</h3>
+                        <p>Перфектна биомеханика в действие. Използвай силата на противника, завърти се под центъра му на тежестта и го прехвърли чисто на мата.</p>
+                    </div>
+                    <div class="video-card" onclick="OpenFullScreen('videos/RearNakedChocke.mp4')">
+                        <video src="videos/RearNakedChocke.mp4"></video>
+                        <h3>Rear Naked Choke</h3>
+                        <p>Кралят на събмишъните в граплинга. Контролът над гърба на опонента е най-сигурният начин да изолираш врата и да го накараш да се предаде.</p>
+                    </div>
+                    <div class="video-card" onclick="OpenFullScreen('videos/Single_leg_TakeDown.mp4')">
+                        <video src="videos/Single_leg_TakeDown.mp4"></video>
+                        <h3>Влизане в един крак</h3>
+                        <p>Single Leg Takedown:Една от най-ефективните техники за преход от изправен стоеж към игра на земя.</p>
+                    </div>
+                    <div class="video-card" onclick="OpenFullScreen('videos/RearNakedChocke.mp4')">
+                        <video src="videos/RearNakedChocke.mp4"></video>
+                        <h3>Rear Naked Choke</h3>
+                        <p>Кралят на събмишъните в граплинга. Контролът над гърба на опонента е най-сигурният начин да изолираш врата и да го накараш да се предаде.</p>
+                    </div>
+                </section>
+                    
+                <div class="full-screen" id="full-screen">
+                    <button onclick="CloseFullScreen()">&#10006;</button>
+                    <video controls autoplay loop></video>
+                </div>
+            </main>
+        </div>
+        <footer class="footer-container">
+            <div class="footer-wrapper">
+                <div class="footer-logo">
+                    <img src="images/BjjLogoSVG.svg" alt="Brazilian Jiu-Jiutsu Logo">
+                </div>
+                <div class="social-media-wrapper">
+                    <a class="social-media" target="_blank" href="https://www.facebook.com/">
+                        <img src="images/facebook.png" alt="facebook logo">
+                    </a>
+                    <a class="social-media" target="_blank" href="https://www.instagram.com/">
+                        <img src="images/instagram.png" alt="instagram logo">
+                    </a>
+                    <a class="social-media" target="_blank" href="https://www.x.com/">
+                        <img src="images/twitter.png" alt="X logo">
+                    </a>
+                </div>
+            </div>
+            
+           <p>&copy; 2025 Brazilian Jiu-Jitsu. Всички права запазени.</p>
+
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
